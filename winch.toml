@@ -1,0 +1,9 @@
+#:schema schema.json
+
+[toolchain.msvc]
+platform = "x64"
+version = "18"
+
+[dev.vcpkg]
+enable = true
+triplet = "x64-windows"
